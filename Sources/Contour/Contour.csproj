@@ -12,7 +12,7 @@
   <PropertyGroup>
     <IsPackable>true</IsPackable>
     <PackageId>Contour</PackageId>
-    <Version>7.0.0-pr1</Version>
+    <Version>7.0.0</Version>
     <Title>Contour Service Bus</Title>
     <Description>The package contains abstract interfaces of service bus and transport implementations for AMQP/RabbitMQ and Kafka</Description>
     <PackageTags>contour servicebus bus</PackageTags>
